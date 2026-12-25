@@ -1,5 +1,5 @@
 """
-DEEPTRICK — único script.
+DSP - DeepSeekProxy — único script.
 
 O que faz (tudo aqui, em um só arquivo):
 1. Tenta abrir o Google Chrome com um perfil persistente (user-data-dir) e
@@ -38,7 +38,7 @@ CDP_URL = f"http://127.0.0.1:{CDP_PORT}"
 # Pasta do perfil persistente (cookies/login ficam salvos aqui).
 # NOTA: evite pastas sincronizadas pelo OneDrive (pode travar o lock do Chrome).
 # Se tiver problemas, mude para um caminho fora do OneDrive, ex:
-#   PROFILE_DIR = Path(r"C:\Users\gabri\DEEPTRICK_profile")
+#   PROFILE_DIR = Path(r"C:\Users\gabri\DSP - DeepSeekProxy_profile")
 PROFILE_DIR = Path(__file__).resolve().parent / "deepseek_profile"
 
 URL = "https://chat.deepseek.com/"
