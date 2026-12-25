@@ -1,4 +1,4 @@
-# 🧅 DSP - DeepSeekProxy
+# 🧅 DSP - DeepSeekProxy - #OpenSource
 
 ### Interface de terminal para interação com o DeepSeek usando Python, Playwright e Chrome DevTools Protocol (CDP).
 
