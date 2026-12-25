@@ -1,4 +1,4 @@
-# 🧅 DEEPTRICK
+# 🧅 DSP - DeepSeekProxy
 
 ### Interface de terminal para interação com o DeepSeek usando Python, Playwright e Chrome DevTools Protocol (CDP).
 
@@ -10,7 +10,7 @@
 
 ## 📌 Sobre o projeto
 
-O **DEEPTRICK** é uma ferramenta desenvolvida em Python que permite interagir com o chatbot DeepSeek diretamente pelo terminal do Windows.
+O **DSP - DeepSeekProxy** é uma ferramenta desenvolvida em Python que permite interagir com o chatbot DeepSeek diretamente pelo terminal do Windows.
 
 Utilizando o Google Chrome, Playwright e Chrome DevTools Protocol (CDP), o projeto automatiza o envio de mensagens e a captura das respostas através da interface web oficial do DeepSeek.
 
@@ -65,7 +65,7 @@ Links oficiais:
 
 **Importante:** durante a instalação do Python no Windows, marque a opção `Add Python to PATH`, caso esteja disponível.
 
-## 2. Baixando o DEEPTRICK
+## 2. Baixando o DSP - DeepSeekProxy
 
 Existem duas maneiras de obter o projeto.
 
@@ -74,20 +74,20 @@ Existem duas maneiras de obter o projeto.
 Abra o PowerShell e execute:
 
 ```powershell
-git clone https://github.com/SEU-USUARIO/DEEPTRICK.git
+git clone https://github.com/secdevdf/DSP-DeepSeekProxy.git
 ```
 
 Entre na pasta:
 
 ```powershell
-cd DEEPTRICK
+cd DSP - DeepSeekProxy
 ```
 
 Substitua `SEU-USUARIO` pelo usuário responsável pelo repositório no GitHub.
 
 ### Opção B — Download pelo GitHub
 
-1. Acesse o repositório do DEEPTRICK.
+1. Acesse o repositório do DSP - DeepSeekProxy.
 2. Clique no botão verde `Code`.
 3. Selecione `Download ZIP`.
 4. Extraia o arquivo baixado.
@@ -97,7 +97,7 @@ Substitua `SEU-USUARIO` pelo usuário responsável pelo repositório no GitHub.
 
 O ambiente virtual mantém as dependências do projeto isoladas das demais instalações Python do computador.
 
-Dentro da pasta do DEEPTRICK, execute:
+Dentro da pasta do DSP - DeepSeekProxy, execute:
 
 ```powershell
 python -m venv venv
@@ -116,7 +116,7 @@ No PowerShell, execute:
 Se tudo funcionar corretamente, o terminal apresentará algo semelhante a:
 
 ```text
-(venv) PS C:\...\DEEPTRICK>
+(venv) PS C:\...\DSP - DeepSeekProxy>
 ```
 
 O prefixo `(venv)` indica que o ambiente virtual está ativo.
@@ -157,7 +157,7 @@ Agora instale o Playwright:
 pip install playwright
 ```
 
-O DEEPTRICK utiliza o Google Chrome instalado no sistema através do CDP, portanto não é necessário executar `playwright install chromium`.
+O DSP - DeepSeekProxy utiliza o Google Chrome instalado no sistema através do CDP, portanto não é necessário executar `playwright install chromium`.
 
 ### Verificando a instalação
 
@@ -169,7 +169,7 @@ pip show playwright
 
 Se as informações do pacote forem exibidas, a instalação foi concluída.
 
-## 6. Executando o DEEPTRICK
+## 6. Executando o DSP - DeepSeekProxy
 
 Com todas as dependências instaladas e o ambiente virtual ativado, execute:
 
@@ -177,7 +177,7 @@ Com todas as dependências instaladas e o ambiente virtual ativado, execute:
 python .\deepseek_unico.py
 ```
 
-Pronto! O DEEPTRICK tentará iniciar o Chrome automaticamente.
+Pronto! O DSP - DeepSeekProxy tentará iniciar o Chrome automaticamente.
 
 ---
 
@@ -186,7 +186,7 @@ Pronto! O DEEPTRICK tentará iniciar o Chrome automaticamente.
 Na primeira execução, o programa poderá criar automaticamente os diretórios necessários:
 
 ```text
-DEEPTRICK/
+DSP - DeepSeekProxy/
 │
 ├── deepseek_unico.py
 ├── venv/
@@ -307,7 +307,7 @@ CDP_WAIT_TIMEOUT = 25
 
 # 🖥️ Inicialização manual do Chrome
 
-Caso a inicialização automática falhe, o DEEPTRICK exibirá um comando para abrir o Chrome manualmente.
+Caso a inicialização automática falhe, o DSP - DeepSeekProxy exibirá um comando para abrir o Chrome manualmente.
 
 O comando seguirá este formato:
 
@@ -317,7 +317,7 @@ O comando seguirá este formato:
 
 Copie o comando apresentado pelo próprio programa e cole no PowerShell.
 
-Depois que o Chrome abrir, retorne ao terminal do DEEPTRICK e pressione ENTER.
+Depois que o Chrome abrir, retorne ao terminal do DSP - DeepSeekProxy e pressione ENTER.
 
 **Atenção:** no PowerShell, execute o comando em uma única linha. A barra invertida (`\`) não funciona como continuação de linha.
 
@@ -371,7 +371,7 @@ Verifique também se a porta não está sendo utilizada por outro processo.
 
 Esse erro pode ocorrer quando o Playwright não consegue criar arquivos temporários no diretório padrão do Windows.
 
-O DEEPTRICK utiliza o diretório local `_temp` para contornar esse problema.
+O DSP - DeepSeekProxy utiliza o diretório local `_temp` para contornar esse problema.
 
 Verifique se o usuário possui permissão de escrita na pasta do projeto.
 
@@ -394,7 +394,7 @@ Se necessário, aumente o valor de `RESPONSE_TIMEOUT`.
 
 # 🔐 Segurança e privacidade
 
-O DEEPTRICK utiliza um perfil local do Chrome para preservar a sessão do usuário.
+O DSP - DeepSeekProxy utiliza um perfil local do Chrome para preservar a sessão do usuário.
 
 Alguns cuidados importantes:
 
@@ -411,7 +411,7 @@ A porta CDP permite controle significativo do navegador. Mantenha seu acesso res
 # 📁 Estrutura recomendada para distribuição
 
 ```text
-DEEPTRICK/
+DSP - DeepSeekProxy/
 │
 ├── deepseek_unico.py
 ├── README.md
@@ -460,7 +460,7 @@ Esses arquivos e diretórios não devem ser enviados ao repositório público.
 
 # ⚠️ Aviso legal
 
-O DEEPTRICK é um projeto independente e não possui vínculo oficial com a DeepSeek ou com o Google.
+O DSP - DeepSeekProxy é um projeto independente e não possui vínculo oficial com a DeepSeek ou com o Google.
 
 Seu funcionamento depende da disponibilidade da interface web do DeepSeek e dos seletores utilizados para identificar os elementos da página.
 
@@ -472,14 +472,14 @@ O usuário é responsável pelo uso adequado da ferramenta, respeitando os termo
 
 # 👨‍💻 Créditos
 
-**Projeto:** DEEPTRICK  
+**Projeto:** DSP - DeepSeekProxy  
 **Desenvolvimento:** Gabriel Machado  
 **Linguagem:** Python  
 **Automação:** Playwright + Chrome DevTools Protocol
 
 ---
 
-### 🧅 DEEPTRICK
+### 🧅 DSP - DeepSeekProxy
 
 *Terminal Interface. Persistent Session. Direct Interaction.*
 
