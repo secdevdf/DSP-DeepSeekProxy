@@ -4,7 +4,7 @@
 
 **Versão:** 1.0  
 **Status:** Funcional  
-**Desenvolvimento:** Gabriel Machado
+**Desenvolvimento:** SecdevDF
 
 ---
 
@@ -473,7 +473,7 @@ O usuário é responsável pelo uso adequado da ferramenta, respeitando os termo
 # 👨‍💻 Créditos
 
 **Projeto:** DSP - DeepSeekProxy  
-**Desenvolvimento:** Gabriel Machado  
+**Desenvolvimento:** SecdevDF  
 **Linguagem:** Python  
 **Automação:** Playwright + Chrome DevTools Protocol
 
@@ -483,4 +483,4 @@ O usuário é responsável pelo uso adequado da ferramenta, respeitando os termo
 
 *Terminal Interface. Persistent Session. Direct Interaction.*
 
-**by Gabriel Machado**
+**by SecdevDF**
